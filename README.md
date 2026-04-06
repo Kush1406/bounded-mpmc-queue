@@ -6,7 +6,7 @@ This project implements a bound multi-producer multi-consumer queue using only s
 
 ## Design
 
-- Backing Structure: VecQueue
+- Backing Structure: VecDeque
 - Synchronization:
   - Mutex for mutual exclusion
   - Condvar for blocking procedures/consumers
@@ -22,18 +22,33 @@ This project implements a bound multi-producer multi-consumer queue using only s
 Measured throughput across:
 
 - Thread counts: 1, 2, 4, 8
-- Capacitities: 64, 256, 1024
-- Symmetric + assymetric workloads
+- Capacities: 64, 256, 1024
+- Symmetric + asymmetric workloads
 
-Run:
+### Run benchmarks:
 
-```
+```bash
 cargo bench
 ```
 
+### Results
+
+```md
+- Summary: results/summary.md
+- Raw output: results/benchmarks.txt
+```
+
+Benchmarks were executed in release mode (default for cargo bench).
+
+### Observations (high-level)
+
+- Throughput decreases as contention increases
+- Larger queue capacities reduce blocking frequency
+- Performance scales well up to moderate thread counts, after which lock contention dominates
+
 ## Tests
 
-```
+```bash
 cargo test
 ```
 

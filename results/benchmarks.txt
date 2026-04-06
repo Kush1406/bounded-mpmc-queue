@@ -1,0 +1,84 @@
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+mpmc_queue/1 threads, capacity 64
+                        time:   [4.6823 ms 4.8482 ms 5.0355 ms]
+                        change: [-8.8808% -4.7989% -0.0795%] (p = 0.03 < 0.05)
+                        Change within noise threshold.
+Found 17 outliers among 100 measurements (17.00%)
+  7 (7.00%) high mild
+  10 (10.00%) high severe
+mpmc_queue/1 threads, capacity 256
+                        time:   [3.6665 ms 3.8742 ms 4.1077 ms]
+                        change: [-13.759% -8.2379% -2.2406%] (p = 0.00 < 0.05)
+                        Performance has improved.
+Found 12 outliers among 100 measurements (12.00%)
+  2 (2.00%) high mild
+  10 (10.00%) high severe
+mpmc_queue/1 threads, capacity 1024
+                        time:   [3.0592 ms 3.1567 ms 3.2737 ms]
+                        change: [-8.2292% -4.7677% -0.7344%] (p = 0.01 < 0.05)
+                        Change within noise threshold.
+Found 9 outliers among 100 measurements (9.00%)
+  2 (2.00%) high mild
+  7 (7.00%) high severe
+mpmc_queue/2 threads, capacity 64
+                        time:   [12.575 ms 13.368 ms 14.303 ms]
+                        change: [-50.324% -46.708% -42.511%] (p = 0.00 < 0.05)
+                        Performance has improved.
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+mpmc_queue/2 threads, capacity 256
+                        time:   [9.0539 ms 9.5207 ms 10.094 ms]
+                        change: [-43.125% -39.462% -35.186%] (p = 0.00 < 0.05)
+                        Performance has improved.
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+mpmc_queue/2 threads, capacity 1024
+                        time:   [14.044 ms 15.627 ms 17.264 ms]
+                        change: [+30.255% +46.245% +64.542%] (p = 0.00 < 0.05)
+                        Performance has regressed.
+mpmc_queue/4 threads, capacity 64
+                        time:   [37.107 ms 38.590 ms 40.022 ms]
+                        change: [+26.292% +34.484% +42.846%] (p = 0.00 < 0.05)
+                        Performance has regressed.
+Found 7 outliers among 100 measurements (7.00%)
+  6 (6.00%) low mild
+  1 (1.00%) high mild
+mpmc_queue/4 threads, capacity 256
+                        time:   [27.037 ms 27.989 ms 28.982 ms]
+                        change: [+27.103% +34.256% +41.228%] (p = 0.00 < 0.05)
+                        Performance has regressed.
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+mpmc_queue/4 threads, capacity 1024
+                        time:   [18.424 ms 19.143 ms 19.884 ms]
+                        change: [+6.8204% +13.023% +18.958%] (p = 0.00 < 0.05)
+                        Performance has regressed.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+mpmc_queue/8 threads, capacity 64
+                        time:   [57.057 ms 61.404 ms 66.027 ms]
+                        change: [-12.904% -4.0396% +5.6040%] (p = 0.43 > 0.05)
+                        No change in performance detected.
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+mpmc_queue/8 threads, capacity 256
+                        time:   [34.835 ms 35.763 ms 36.861 ms]
+                        change: [-31.944% -26.028% -19.667%] (p = 0.00 < 0.05)
+                        Performance has improved.
+Found 8 outliers among 100 measurements (8.00%)
+  4 (4.00%) high mild
+  4 (4.00%) high severe
+mpmc_queue/8 threads, capacity 1024
+                        time:   [31.822 ms 32.508 ms 33.282 ms]
+                        change: [-9.6659% -6.0390% -2.5206%] (p = 0.00 < 0.05)
+                        Performance has improved.
+Found 7 outliers among 100 measurements (7.00%)
+  3 (3.00%) high mild
+  4 (4.00%) high severe
+

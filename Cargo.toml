@@ -1,0 +1,11 @@
+[package]
+name = "bounded-mpmc-queue"
+version = "0.1.0"
+edition = "2024"
+
+[dev-dependencies]
+criterion = "0.5"
+
+[[bench]]
+name = "throughput"
+harness = false
